@@ -12,11 +12,9 @@ numpy>=1.21.0
 
 # LLM Integration (automatically used if API keys are available)
 litellm>=1.40.0
-openai>=1.0.0
 
 # Observability (optional - automatically used if API keys are available)
 # Note: LiteLLM requires Langfuse v2, not v3
-langfuse>=2,<3
 
 # Visualization (included in ZenML)
 # These are handled by ZenML's HTMLString type
